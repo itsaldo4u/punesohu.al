@@ -1,0 +1,1345 @@
+{
+  "users": [
+    {
+      "id": "6717",
+      "fullName": "mico",
+      "email": "mico@gmail.com",
+      "password": "mico",
+      "userType": "admin",
+      "blocked": false
+    },
+    {
+      "id": "077d",
+      "fullName": "micos",
+      "email": "micos@gmail.com",
+      "password": "mico1",
+      "userType": "employer"
+    },
+    {
+      "id": "7933",
+      "fullName": "micop",
+      "email": "micop@gmail.com",
+      "userType": "employer"
+    },
+    {
+      "id": "73ab",
+      "fullName": "kleo Shpk",
+      "email": "kleo@gmail.com",
+      "userType": "employer"
+    },
+    {
+      "id": "c3a4",
+      "fullName": "kosi",
+      "email": "kosi@gmail.com",
+      "password": "kosi",
+      "userType": "advertiser"
+    },
+    {
+      "id": "a18f",
+      "fullName": "reklama",
+      "email": "reklama@gmail.com",
+      "password": "reklama",
+      "userType": "advertiser"
+    },
+    {
+      "id": "c3c9",
+      "fullName": "Mico2",
+      "email": "mico2@gmail.com",
+      "password": "mico2",
+      "userType": "jobseeker"
+    },
+    {
+      "id": "1ea1",
+      "fullName": "mico1",
+      "email": "mico1@gmail.com",
+      "password": "mico1",
+      "userType": "jobseeker"
+    }
+  ],
+  "employerProfiles": [
+    {
+      "id": "97a4",
+      "userId": "fb39",
+      "companyName": "Shapka Prova",
+      "email": "shpkaprov@gmail.com",
+      "phone": "069696996969",
+      "website": "shapka@gov.al",
+      "location": "Divjake",
+      "description": "Ne jemi nje kompani shume serioze .flm"
+    },
+    {
+      "id": "5a93",
+      "userId": "077d",
+      "companyName": "Kompania Micos",
+      "email": "micos@gmail.com",
+      "phone": "0696969696",
+      "website": "mico.al",
+      "location": "Tirane",
+      "description": "Ne jemi Mico Kompani!",
+      "logo": "https://bcassetcdn.com/public/blog-ms/production/sites/2/2024/06/Letter-M-logo-design-logo-mark-brand-identity-branding-by-Aditya-Chhatrala.png"
+    },
+    {
+      "id": "d6fc",
+      "userId": "077d",
+      "companyName": "",
+      "email": "micos@gmail.com",
+      "phone": "",
+      "website": "",
+      "location": "",
+      "description": ""
+    },
+    {
+      "id": "c2a1",
+      "userId": "7933",
+      "companyName": "micop Company",
+      "email": "micop@gmail.com",
+      "password": "mico1",
+      "phone": "06969696",
+      "website": "micoshpk.com",
+      "location": "Tiranë, Shqipëri",
+      "description": "Mirë se erdhët në platformën tonë! Plotësoni profilin tuaj për të tërhequr kandidatët më të mirë në tregun shqiptar."
+    },
+    {
+      "id": "90c2",
+      "userId": "a37b",
+      "companyName": "Kleo Shpk Company",
+      "email": "kleo@gmail.com",
+      "password": "kleo1",
+      "phone": "",
+      "website": "",
+      "location": "Tiranë, Shqipëri",
+      "description": "Mirë se erdhët në platformën tonë! Plotësoni profilin tuaj për të tërhequr kandidatët më të mirë në tregun shqiptar."
+    },
+    {
+      "id": "f209",
+      "userId": "5e2f",
+      "companyName": "Kleo Shpk Company",
+      "email": "kleo@gmail.com",
+      "password": "kleo1",
+      "phone": "",
+      "website": "",
+      "location": "Tiranë, Shqipëri",
+      "description": "Mirë se erdhët në platformën tonë! Plotësoni profilin tuaj për të tërhequr kandidatët më të mirë në tregun shqiptar."
+    },
+    {
+      "id": "0b37",
+      "userId": "8639",
+      "companyName": "kleo Shpk Company",
+      "email": "kleo@gmail.com",
+      "password": "kleo1",
+      "phone": "",
+      "website": "",
+      "location": "Tiranë, Shqipëri",
+      "description": "Mirë se erdhët në platformën tonë! Plotësoni profilin tuaj për të tërhequr kandidatët më të mirë në tregun shqiptar."
+    },
+    {
+      "id": "daba",
+      "userId": "73ab",
+      "companyName": "kleo Shpk Company",
+      "email": "kleo@gmail.com",
+      "password": "kleo1",
+      "phone": "",
+      "website": "",
+      "location": "Tiranë, Shqipëri",
+      "description": "Mirë se erdhët në platformën tonë! Plotësoni profilin tuaj për të tërhequr kandidatët më të mirë në tregun shqiptar."
+    }
+  ],
+  "jobOffers": [
+    {
+      "id": "ef26",
+      "title": "xxxxxx",
+      "company": "xxxx",
+      "location": "xxx",
+      "type": "Part-time",
+      "salary": "400$",
+      "description": "xxxxxxxx",
+      "category": "xxxx",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "xxxx",
+        "xxxx",
+        "xxx"
+      ],
+      "postedDate": "2025-11-20T17:50:17.989Z",
+      "updatedDate": "2025-11-20T17:50:17.990Z",
+      "status": "approved",
+      "isSponsored": false,
+      "sponsoredUntil": null,
+      "views": 92,
+      "applicationsCount": 0,
+      "sponsoredPaid": false,
+      "vipPackage": null,
+      "sponsoredRequestedAt": null
+    },
+    {
+      "id": "2ce2",
+      "title": "Arkitekt",
+      "company": "Arkitekt Al",
+      "location": "Gjirokaster",
+      "type": "Part-time",
+      "salary": "500$ ",
+      "description": "kerkohet nje arkitekt me eksperienc !\n",
+      "category": "Arkitekt",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "2 vjet ekspeerienc",
+        "banues ne gjirokaster"
+      ],
+      "postedDate": "2025-11-23T17:27:35.047Z",
+      "updatedDate": "2025-11-23T17:27:35.047Z",
+      "status": "approved",
+      "isSponsored": true,
+      "sponsoredRequestedAt": "2025-11-23T17:27:35.047Z",
+      "sponsoredPaid": true,
+      "sponsoredUntil": "2025-12-23",
+      "views": 101,
+      "applicationsCount": 0,
+      "clicks": 1
+    },
+    {
+      "id": "b781",
+      "title": "Specialist Marketingu",
+      "company": "Marketing AL",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "800$",
+      "description": "Kerkohet nje Specialist per Marketing Dixhital .",
+      "category": "Marketing",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "3+ vjet eksperienc",
+        "i afte ne pune qe ben",
+        "fleksibel me oraret"
+      ],
+      "postedDate": "2025-11-27T18:32:25.363Z",
+      "updatedDate": "2025-11-27T18:32:25.364Z",
+      "status": "approved",
+      "isSponsored": true,
+      "sponsoredRequestedAt": "2025-11-27T18:32:25.365Z",
+      "sponsoredPaid": true,
+      "sponsoredUntil": "2025-12-27",
+      "views": 102,
+      "applicationsCount": 0,
+      "clicks": 1
+    },
+    {
+      "id": "cd7d",
+      "title": "zcvzdcv",
+      "company": "adfasf",
+      "location": "asdfas",
+      "type": "Full-time",
+      "salary": "400$",
+      "description": "adfasd",
+      "category": "sponsor",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "asas"
+      ],
+      "postedDate": "2025-11-27T18:36:10.512Z",
+      "updatedDate": "2025-11-27T18:36:10.513Z",
+      "status": "rejected",
+      "isSponsored": false,
+      "sponsoredRequestedAt": null,
+      "sponsoredPaid": false,
+      "sponsoredUntil": null,
+      "views": 90,
+      "applicationsCount": 0
+    },
+    {
+      "title": "Kerkohet Kasiere",
+      "company": "M Company",
+      "location": "Tirane ",
+      "type": "Full-time",
+      "salary": "600$",
+      "description": "Po kërkojmë një arkëtare të sjellshme dhe të përgjegjshme për të menaxhuar pagesat, mirëpritur klientët dhe mbajtur rendin në zonën e arkës. Kandidatja ideale duhet të ketë komunikim të mirë, korrektësi, aftësi bazë me para dhe të punojë me kujdes nën presion. Eksperienca e mëparshme është e preferuar, por jo e detyrueshme.",
+      "category": "Kasier",
+      "logo": "https://static.vecteezy.com/system/resources/previews/024/220/632/large_2x/letter-m-company-logo-design-free-vector.jpg",
+      "coverImage": "https://www.owlguru.com/wp-content/uploads/wpallimport/files/cashiers/__(1).jpg",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "Të jetë e sjellshme dhe komunikative",
+        "Aftësi bazike në menaxhimin e parave",
+        "Korrektësi dhe përgjegjshmëri në punë",
+        "Aftësi për të punuar nën presion",
+        "Mirëmbajtje e rendit dhe pastërtisë në zonën e arkës",
+        "Eksperienca e mëparshme është avantazh",
+        "Disponueshmëri për orar të plotë"
+      ],
+      "postedDate": "2025-11-29T21:59:06.669Z",
+      "updatedDate": "2025-11-29T22:55:15.377Z",
+      "status": "approved",
+      "isSponsored": true,
+      "sponsoredRequestedAt": "2025-11-29T21:59:06.669Z",
+      "sponsoredPaid": true,
+      "sponsoredUntil": "2025-12-29",
+      "views": 107,
+      "applicationsCount": 0,
+      "id": "4160",
+      "clicks": 4
+    },
+    {
+      "title": "Kerkojm Inxhinier Elektrik",
+      "company": "M&CO Legal",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "1.400$",
+      "description": "Kompania jonë kërkon një Inxhinier Elektrik të kualifikuar për të projektuar, instalur dhe mirëmbajtur sistemet elektrike sipas standarteve të sigurisë dhe kërkesave teknike. Pozicioni përfshin diagnostikimin e defekteve, përgatitjen e skemave teknike, mbikëqyrjen e punimeve dhe sigurimin që të gjitha instalimet të funksionojnë në mënyrë të sigurt dhe efikase. Eksperienca në fushën e instalimeve industriale apo civile konsiderohet avantazh.",
+      "category": "Inxhinier Elektrik",
+      "logo": "https://legalcommunitymena.com/wp-content/uploads/2023/10/M_Co_JPEG.jpg",
+      "coverImage": "https://keystoneacademic-res.cloudinary.com/image/upload/f_auto,q_auto,c_fill,w_1920/element/15/159403_Eleceng.jpg",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "Diplomë në Inxhinieri Elektrike ose fushë të ngjashme",
+        "Njohuri të mira në instalime elektrike civile/industriale",
+        "Aftësi në leximin e skemave dhe projekteve teknike",
+        "Eksperiencë në diagnostikimin dhe zgjidhjen e defekteve",
+        "Njohuri të standardeve të sigurisë elektrike",
+        "Aftësi pune në ekip dhe komunikim profesional",
+        "Përgjegjshmëri dhe saktësi në realizimin e detyrave",
+        "Leje drejtimi (avantazh)"
+      ],
+      "postedDate": "2025-11-29T22:30:54.072Z",
+      "updatedDate": "2025-11-29T22:43:55.032Z",
+      "status": "approved",
+      "isSponsored": true,
+      "sponsoredRequestedAt": "2025-11-29T22:30:54.072Z",
+      "sponsoredPaid": true,
+      "sponsoredUntil": "2025-12-29",
+      "views": 114,
+      "applicationsCount": 0,
+      "id": "acf5",
+      "clicks": 1
+    },
+    {
+      "id": "5bee",
+      "title": "Kerkohet Shitese ne Butik",
+      "company": "Inter M",
+      "location": "Elbasan",
+      "type": "Full-time",
+      "salary": "700$",
+      "description": "Kërkojmë një shitëse të komunikueshme dhe të kujdesshme për një butik femrash. Detyrat përfshijnë asistimin e klienteve, mirëmbajtjen e rendit në dyqan, këshillimin për produktet, menaxhimin e provave të veshjeve dhe përkujdesjen ndaj një ambienti mikpritës. Kandidatja ideale duhet të ketë sens mode, sjellje të mirë dhe aftësi në komunikim me klientët.",
+      "category": "Shitese",
+      "logo": "https://inter-m.com/images/inter-M_OG.jpg",
+      "coverImage": "https://media.istockphoto.com/photos/beautiful-fashion-store-owner-picture-id845367074?k=6&m=845367074&s=612x612&w=0&h=nCyONGAR9Ija0ctgJa8qwzEww6CL9IVPl7RAYN6C64s=",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "Eksperiencë në shitje ose fushë të ngjashme (avantazh)",
+        "Aftësi shumë të mira komunikimi",
+        "Ndjeshmëri për modën dhe aftësi për këshillim të klientëve",
+        "Sjellje pozitive, durim dhe etikë pune",
+        "Aftësi për të punuar në grup dhe nën presion",
+        "Mirëmbajtje e rendit dhe organizimit në butik",
+        "Disponueshmëri për orare fleksibël"
+      ],
+      "postedDate": "2025-11-29T23:11:44.331Z",
+      "updatedDate": "2025-11-29T23:11:44.331Z",
+      "status": "approved",
+      "isSponsored": true,
+      "sponsoredRequestedAt": "2025-11-29T23:11:44.331Z",
+      "sponsoredPaid": true,
+      "sponsoredUntil": "2025-12-29",
+      "views": 670,
+      "applicationsCount": 0,
+      "clicks": 4
+    },
+    {
+      "id": "1d51",
+      "title": "Konsulent Shitjesh",
+      "company": "Delta Home",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "80.000 Lek",
+      "description": "Delta Home kërkon të punësojë një Konsulent Shitjesh energjik dhe profesionist, i cili do të asistojë klientët në zgjedhjen e produkteve për arredimin dhe mobilimin e shtëpisë. Personi duhet të ketë aftësi të shkëlqyera komunikimi, njohuri bazë mbi produktet e arredimit dhe të jetë i aftë të ndërtojë marrëdhënie besimi me klientët.\nDetyra kryesore është të prezantojë produktet, të ofrojë këshillim të saktë, të bëjë kombinime sipas kërkesave dhe të udhëheqë klientin deri në finalizimin e shitjes.",
+      "category": "Konsulent Shitjesh",
+      "logo": "https://tiaprivateterminal.com/wp-content/uploads/2023/03/DELTA2.png",
+      "coverImage": "https://plus.unsplash.com/premium_photo-1682097379771-082f70085106?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "employerId": "73ab",
+      "employerEmail": "kleo@gmail.com",
+      "requirements": [
+        "Eksperiencë e mëparshme në shitje (preferohet sektor mobiljesh/arredimi).",
+        "Aftësi shumë të mira komunikimi dhe prezantimi.",
+        "Njohuri të bazës për materialet, modelet, kombinimet dhe trendet e arredimit (avantazh).",
+        "Aftësi për të kuptuar nevojat e klientit dhe për të dhënë zgjidhje të personalizuara.",
+        "Puna në ekip dhe aftësi organizative.",
+        "Fleksibilitet dhe energji pozitive në punë.",
+        "Përdorimi i programeve bazë (Word/Excel); njohja e programeve të arredimit është avantazh.",
+        "Disponueshmëri për orare të zgjatura ose fundjava (sipas turnit)."
+      ],
+      "postedDate": "2025-12-02T15:41:34.532Z",
+      "updatedDate": "2025-12-02T15:41:34.532Z",
+      "status": "approved",
+      "isSponsored": false,
+      "sponsoredRequestedAt": null,
+      "sponsoredPaid": false,
+      "sponsoredUntil": null,
+      "views": 96,
+      "applicationsCount": 0
+    },
+    {
+      "id": "1d57",
+      "title": "Konsulent Shitjesh",
+      "company": "Delta Home",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "80.000 Lek",
+      "description": "Delta Home kërkon të punësojë një Konsulent Shitjesh energjik dhe profesionist, i cili do të asistojë klientët në zgjedhjen e produkteve për arredimin dhe mobilimin e shtëpisë. Personi duhet të ketë aftësi të shkëlqyera komunikimi, njohuri bazë mbi produktet e arredimit dhe të jetë i aftë të ndërtojë marrëdhënie besimi me klientët.\nDetyra kryesore është të prezantojë produktet, të ofrojë këshillim të saktë, të bëjë kombinime sipas kërkesave dhe të udhëheqë klientin deri në finalizimin e shitjes.",
+      "category": "Konsulent Shitjesh",
+      "logo": "https://tiaprivateterminal.com/wp-content/uploads/2023/03/DELTA2.png",
+      "coverImage": "https://plus.unsplash.com/premium_photo-1682097379771-082f70085106?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "employerId": "73ab",
+      "employerEmail": "kleo@gmail.com",
+      "requirements": [
+        "Eksperiencë e mëparshme në shitje (preferohet sektor mobiljesh/arredimi).",
+        "Aftësi shumë të mira komunikimi dhe prezantimi.",
+        "Njohuri të bazës për materialet, modelet, kombinimet dhe trendet e arredimit (avantazh).",
+        "Aftësi për të kuptuar nevojat e klientit dhe për të dhënë zgjidhje të personalizuara.",
+        "Puna në ekip dhe aftësi organizative.",
+        "Fleksibilitet dhe energji pozitive në punë.",
+        "Përdorimi i programeve bazë (Word/Excel); njohja e programeve të arredimit është avantazh.",
+        "Disponueshmëri për orare të zgjatura ose fundjava (sipas turnit)."
+      ],
+      "postedDate": "2025-12-02T15:41:34.532Z",
+      "updatedDate": "2025-12-02T15:41:34.532Z",
+      "status": "approved",
+      "isSponsored": false,
+      "sponsoredRequestedAt": null,
+      "sponsoredPaid": false,
+      "sponsoredUntil": null,
+      "views": 93,
+      "applicationsCount": 0
+    },
+    {
+      "id": "1d53",
+      "title": "Konsulent Shitjesh",
+      "company": "Delta Home",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "80.000 Lek",
+      "description": "Delta Home kërkon të punësojë një Konsulent Shitjesh energjik dhe profesionist, i cili do të asistojë klientët në zgjedhjen e produkteve për arredimin dhe mobilimin e shtëpisë. Personi duhet të ketë aftësi të shkëlqyera komunikimi, njohuri bazë mbi produktet e arredimit dhe të jetë i aftë të ndërtojë marrëdhënie besimi me klientët.\nDetyra kryesore është të prezantojë produktet, të ofrojë këshillim të saktë, të bëjë kombinime sipas kërkesave dhe të udhëheqë klientin deri në finalizimin e shitjes.",
+      "category": "Konsulent Shitjesh",
+      "logo": "https://tiaprivateterminal.com/wp-content/uploads/2023/03/DELTA2.png",
+      "coverImage": "https://plus.unsplash.com/premium_photo-1682097379771-082f70085106?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "employerId": "73ab",
+      "employerEmail": "kleo@gmail.com",
+      "requirements": [
+        "Eksperiencë e mëparshme në shitje (preferohet sektor mobiljesh/arredimi).",
+        "Aftësi shumë të mira komunikimi dhe prezantimi.",
+        "Njohuri të bazës për materialet, modelet, kombinimet dhe trendet e arredimit (avantazh).",
+        "Aftësi për të kuptuar nevojat e klientit dhe për të dhënë zgjidhje të personalizuara.",
+        "Puna në ekip dhe aftësi organizative.",
+        "Fleksibilitet dhe energji pozitive në punë.",
+        "Përdorimi i programeve bazë (Word/Excel); njohja e programeve të arredimit është avantazh.",
+        "Disponueshmëri për orare të zgjatura ose fundjava (sipas turnit)."
+      ],
+      "postedDate": "2025-12-02T15:41:34.532Z",
+      "updatedDate": "2025-12-02T15:41:34.532Z",
+      "status": "approved",
+      "isSponsored": false,
+      "sponsoredRequestedAt": null,
+      "sponsoredPaid": false,
+      "sponsoredUntil": null,
+      "views": 88,
+      "applicationsCount": 0
+    },
+    {
+      "id": "1d55",
+      "title": "Konsulent Shitjesh",
+      "company": "Delta Home",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "80.000 Lek",
+      "description": "Delta Home kërkon të punësojë një Konsulent Shitjesh energjik dhe profesionist, i cili do të asistojë klientët në zgjedhjen e produkteve për arredimin dhe mobilimin e shtëpisë. Personi duhet të ketë aftësi të shkëlqyera komunikimi, njohuri bazë mbi produktet e arredimit dhe të jetë i aftë të ndërtojë marrëdhënie besimi me klientët.\nDetyra kryesore është të prezantojë produktet, të ofrojë këshillim të saktë, të bëjë kombinime sipas kërkesave dhe të udhëheqë klientin deri në finalizimin e shitjes.",
+      "category": "Konsulent Shitjesh",
+      "logo": "https://tiaprivateterminal.com/wp-content/uploads/2023/03/DELTA2.png",
+      "coverImage": "https://plus.unsplash.com/premium_photo-1682097379771-082f70085106?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "employerId": "73ab",
+      "employerEmail": "kleo@gmail.com",
+      "requirements": [
+        "Eksperiencë e mëparshme në shitje (preferohet sektor mobiljesh/arredimi).",
+        "Aftësi shumë të mira komunikimi dhe prezantimi.",
+        "Njohuri të bazës për materialet, modelet, kombinimet dhe trendet e arredimit (avantazh).",
+        "Aftësi për të kuptuar nevojat e klientit dhe për të dhënë zgjidhje të personalizuara.",
+        "Puna në ekip dhe aftësi organizative.",
+        "Fleksibilitet dhe energji pozitive në punë.",
+        "Përdorimi i programeve bazë (Word/Excel); njohja e programeve të arredimit është avantazh.",
+        "Disponueshmëri për orare të zgjatura ose fundjava (sipas turnit)."
+      ],
+      "postedDate": "2025-12-02T15:41:34.532Z",
+      "updatedDate": "2025-12-02T15:41:34.532Z",
+      "status": "approved",
+      "isSponsored": false,
+      "sponsoredRequestedAt": null,
+      "sponsoredPaid": false,
+      "sponsoredUntil": null,
+      "views": 21,
+      "applicationsCount": 0
+    },
+    {
+      "id": "89a4",
+      "title": "Recepsioniste Adriatik Resort",
+      "company": "Kompania Micos",
+      "location": "Durres",
+      "type": "Full-time",
+      "salary": "80.000 Lek",
+      "description": "📝 Përshkrimi i Punës\n\nHotel Adriatik kërkon një recepsioniste energjike dhe të komunikueshme për të mirëpritur mysafirët, për t’i asistuar gjatë qëndrimit dhe për të mbajtur një përvojë të shkëlqyer shërbimi.\n\n🛠️ Përgjegjësitë Kryesore\n\nMirëpret mysafirët dhe kryen check-in / check-out\n\nPërgjigjet telefonatave dhe rezervimeve\n\nJep informacion për shërbimet dhe ambientet e hotelit\n\nRegjistron pagesat dhe menaxhon kasa ditore\n\nKoordinon me housekeeping dhe departamentet e tjera\n\nRuajtja e standardeve të komunikimit dhe korrektesës",
+      "category": "Recepsioniste",
+      "logo": "https://bcassetcdn.com/public/blog-ms/production/sites/2/2024/06/Letter-M-logo-design-logo-mark-brand-identity-branding-by-Aditya-Chhatrala.png",
+      "coverImage": "https://static.vecteezy.com/system/resources/thumbnails/055/573/651/small/smiling-female-receptionist-working-at-hotel-reception-desk-photo.jpg",
+      "phone": "0696969696",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "🎯 Kërkesat",
+        "Aftësi shumë të mira komunikimi dhe sjellje miqësore",
+        "Njohuri bazike kompjuterike (Word, Excel)",
+        "Puna me turne (ditë / natë)",
+        "Përvojë në resepsion ose turizëm është avantazh",
+        "Njohja e gjuhës angleze është e detyrueshme",
+        "⭐ Preferohen",
+        "Njohja e gjuhëve të tjera (italisht, gjermanisht)",
+        "Eksperiencë në hoteleri/turizëm"
+      ],
+      "postedDate": "2025-12-08T11:55:34.978Z",
+      "updatedDate": "2025-12-08T11:55:34.978Z",
+      "status": "approved",
+      "isSponsored": true,
+      "vipPackage": "basic",
+      "sponsoredRequestedAt": "2025-12-08T11:55:34.978Z",
+      "sponsoredPaid": true,
+      "sponsoredUntil": "2025-12-23T11:55:34.978Z",
+      "views": 134,
+      "applicationsCount": 0,
+      "clicks": 1
+    },
+    {
+      "id": "031c",
+      "title": "Kamarier / Banakier",
+      "company": "Kompania Micos",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "70.000 lek",
+      "description": "Bar-Restaurant në Tiranë kërkon kamarier/e me përvojë për shërbim cilësor ndaj klientëve.\n\nDetyrat\n\nShërbimi i klientëve sipas standardeve\n\nMarrja e porosive dhe komunikimi me kuzhinën\n\nMbajtja e ambientit të pastër dhe e organizuar\n\nMenaxhimi i pagesave (kasë POS)",
+      "category": "Kamarier",
+      "logo": "https://bcassetcdn.com/public/blog-ms/production/sites/2/2024/06/Letter-M-logo-design-logo-mark-brand-identity-branding-by-Aditya-Chhatrala.png",
+      "coverImage": "https://barschool.b-cdn.net/wp-content/uploads/2018/11/18-barman-behind-bar.jpg",
+      "phone": "0696969696",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "Eksperiencë në fushë (minimum 6 muaj)",
+        "Shkathtësi komunikimi dhe buzëqeshje",
+        "Aftësi pune me ritëm të shpejtë",
+        "Disponueshmëri për turne + fundjavë"
+      ],
+      "postedDate": "2025-12-08T13:52:26.814Z",
+      "updatedDate": "2025-12-08T13:52:26.814Z",
+      "status": "approved",
+      "isSponsored": false,
+      "vipPackage": null,
+      "sponsoredRequestedAt": null,
+      "sponsoredPaid": false,
+      "sponsoredUntil": null,
+      "views": 27,
+      "applicationsCount": 0
+    },
+    {
+      "id": "fa7b",
+      "title": "daffad",
+      "company": "kleo Shpk Company",
+      "location": "Tiranë, Shqipëri",
+      "type": "Full-time",
+      "salary": "345",
+      "description": "gdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcg",
+      "category": "bubu",
+      "logo": "https://bcassetcdn.com/public/blog-ms/production/sites/2/2024/06/Letter-M-logo-design-logo-mark-brand-identity-branding-by-Aditya-Chhatrala.png",
+      "coverImage": "https://plus.unsplash.com/premium_photo-1682097379771-082f70085106?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "phone": "5637654656",
+      "employerId": "73ab",
+      "employerEmail": "kleo@gmail.com",
+      "requirements": [
+        "gdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcggdhklgkgfzghjiigxfgcghcg"
+      ],
+      "postedDate": "2025-12-11T11:40:54.733Z",
+      "updatedDate": "2025-12-11T11:40:54.733Z",
+      "status": "pending",
+      "isSponsored": false,
+      "vipPackage": null,
+      "sponsoredRequestedAt": null,
+      "sponsoredPaid": false,
+      "sponsoredUntil": null,
+      "views": 14,
+      "applicationsCount": 0
+    },
+    {
+      "id": "8818",
+      "title": "sfasfa",
+      "company": "Kompania Micos",
+      "location": "Tirane",
+      "type": "Full-time",
+      "salary": "80.000 Lek",
+      "description": "weategsgs",
+      "category": "Kasier",
+      "logo": "https://bcassetcdn.com/public/blog-ms/production/sites/2/2024/06/Letter-M-logo-design-logo-mark-brand-identity-branding-by-Aditya-Chhatrala.png",
+      "coverImage": "https://barschool.b-cdn.net/wp-content/uploads/2018/11/18-barman-behind-bar.jpg",
+      "phone": "0696969696",
+      "employerId": "077d",
+      "employerEmail": "micos@gmail.com",
+      "requirements": [
+        "srgsfgf",
+        "sfgdgd",
+        "dfgdgfd",
+        "dfgdfgdf"
+      ],
+      "postedDate": "2025-12-22T15:56:55.199Z",
+      "updatedDate": "2025-12-22T15:56:55.199Z",
+      "status": "approved",
+      "isSponsored": true,
+      "vipPackage": "basic",
+      "sponsoredRequestedAt": "2025-12-22T15:56:55.199Z",
+      "sponsoredPaid": true,
+      "sponsoredUntil": "2026-01-06T15:56:55.199Z",
+      "views": 17,
+      "applicationsCount": 0,
+      "clicks": 1
+    }
+  ],
+  "jobAnalytics": [
+    {
+      "id": "analytics_1765450110877",
+      "jobId": "5bee",
+      "views": 61,
+      "clicks": 5,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:22.800Z"
+    },
+    {
+      "id": "analytics_1765450110878",
+      "jobId": "acf5",
+      "views": 58,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:22.801Z"
+    },
+    {
+      "id": "analytics_1765450110879",
+      "jobId": "4160",
+      "views": 58,
+      "clicks": 1,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:09:32.320Z"
+    },
+    {
+      "id": "analytics_1765450110881",
+      "jobId": "b781",
+      "views": 57,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:09:32.341Z"
+    },
+    {
+      "id": "analytics_1765450110883",
+      "jobId": "2ce2",
+      "views": 57,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:09:32.377Z"
+    },
+    {
+      "id": "analytics_1765450110893",
+      "jobId": "ef26",
+      "views": 55,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:09:32.399Z"
+    },
+    {
+      "id": "analytics_1765450110898",
+      "jobId": "1d51",
+      "views": 53,
+      "clicks": 1,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:22.863Z"
+    },
+    {
+      "id": "analytics_1765450110899",
+      "jobId": "1d57",
+      "views": 54,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:22.864Z"
+    },
+    {
+      "id": "analytics_1765450110901",
+      "jobId": "1d53",
+      "views": 51,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:22.866Z"
+    },
+    {
+      "id": "analytics_1765450110902",
+      "jobId": "cd7d",
+      "views": 53,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:22.866Z"
+    },
+    {
+      "id": "analytics_1765450342710",
+      "jobId": "89a4",
+      "views": 20,
+      "clicks": 39,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:30.317Z"
+    },
+    {
+      "id": "analytics_1765450342712",
+      "jobId": "1d55",
+      "views": 11,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:30.322Z"
+    },
+    {
+      "id": "analytics_1765450342711",
+      "jobId": "031c",
+      "views": 18,
+      "clicks": 0,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:30.319Z"
+    },
+    {
+      "id": "analytics_1765453297130",
+      "jobId": "fa7b",
+      "views": 4,
+      "clicks": 1,
+      "applicationsCount": 0,
+      "lastUpdated": "2025-12-15T11:41:30.318Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "faee",
+      "jobId": "5bee",
+      "jobTitle": "Kerkohet Shitese ne Butik",
+      "userId": "1ea1",
+      "candidateEmail": "mico1@gmail.com",
+      "coverLetter": "kncknkzm,c m,znc",
+      "cvId": "2692",
+      "status": "pending",
+      "appliedDate": "2025-12-17T18:41:19.356Z"
+    },
+    {
+      "id": "5458",
+      "jobId": "4160",
+      "jobTitle": "Kerkohet Kasiere",
+      "userId": "1ea1",
+      "candidate": "Plotëso më vonë",
+      "candidateEmail": "mico1@gmail.com",
+      "coverLetter": "xfhxgj",
+      "cvId": "1766157213916",
+      "cvName": "CV_Eraldo_Mecani.Front-end.pdf",
+      "status": "pending",
+      "appliedDate": "2025-12-21T15:47:49.614Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "2692",
+      "name": "Eraldo_Mecani_CV it.pdf",
+      "type": "application/pdf",
+      "userId": null,
+      "uploadedAt": "2025-11-17T18:50:59.921Z"
+    }
+  ],
+  "savedJobs": [
+    {
+      "id": "8f29",
+      "userId": null,
+      "jobIds": [
+        "5bee",
+        "4160"
+      ]
+    }
+  ],
+  "adPlans": [
+    {
+      "id": "basic",
+      "name": "Basic",
+      "price": 10,
+      "period": "/muaj",
+      "gradientFrom": "from-cyan-400",
+      "gradientTo": "to-blue-600",
+      "popular": false,
+      "features": [
+        "1 reklamë aktive",
+        "Pozicion i zakonshëm",
+        "Statistika bazë",
+        "Support standard"
+      ],
+      "order": 1
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "price": 17,
+      "period": "/muaj",
+      "gradientFrom": "from-purple-500",
+      "gradientTo": "to-pink-500",
+      "popular": true,
+      "features": [
+        "3 reklama aktive",
+        "Pozicion i lartë (top rotation)",
+        "Statistika të avancuara",
+        "Support prioritar",
+        "A/B testing"
+      ],
+      "order": 2
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price": 30,
+      "period": "/muaj",
+      "gradientFrom": "from-orange-500",
+      "gradientTo": "to-red-500",
+      "popular": false,
+      "features": [
+        "Reklama pa limit",
+        "Pozicionim ekskluziv",
+        "Advanced analytics",
+        "Dedicated account manager",
+        "Custom ad formats"
+      ],
+      "order": 3
+    }
+  ],
+  "adSubscriptions": [
+    {
+      "id": "sub_demo_1",
+      "userId": "adv_001",
+      "planId": "premium",
+      "status": "active",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "autoRenew": true,
+      "paymentStatus": "confirmed",
+      "paymentMethod": "bank_transfer",
+      "paymentProof": "https://via.placeholder.com/600x400/4CAF50/FFFFFF?text=Payment+Proof",
+      "bankReference": "REF20251201001",
+      "amount": 99,
+      "currency": "EUR",
+      "approvedBy": "6717",
+      "approvedAt": "2025-12-01T10:30:00Z"
+    },
+    {
+      "id": "e731",
+      "userId": null,
+      "planId": "premium",
+      "status": "active",
+      "startDate": "2025-12-01",
+      "endDate": "2026-01-01",
+      "autoRenew": false,
+      "paymentStatus": "confirmed",
+      "paymentMethod": "bank_transfer",
+      "bankReference": "erefsvdfasgeg",
+      "paymentProof": "https://images.search.yahoo.com/search/images;_ylt=AwriiZ7UkC1ps7MOmhNXNyoA;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=milk&fr2=piv-web&type=E210US91215G0&fr=mcafee&imgurl=https%3A%2F%2Fhealth.maryland.gov%2Flaboratories%2FPublishingImages%2Fmilk.jpg",
+      "amount": 99,
+      "currency": "EUR",
+      "approvedAt": "2025-12-02T14:59:41.732Z",
+      "approvedBy": "admin"
+    },
+    {
+      "id": "4232",
+      "userId": "a18f",
+      "planId": "premium",
+      "status": "active",
+      "startDate": "2025-12-04",
+      "endDate": "2026-01-04",
+      "autoRenew": false,
+      "paymentStatus": "confirmed",
+      "paymentMethod": "bank_transfer",
+      "bankReference": "",
+      "amount": 99,
+      "currency": "EUR",
+      "approvedAt": "2025-12-04T14:22:36.959Z",
+      "approvedBy": "admin"
+    },
+    {
+      "id": "5eb0",
+      "userId": "a18f",
+      "planId": "enterprise",
+      "status": "cancelled",
+      "startDate": "2025-12-04",
+      "endDate": "2026-01-04",
+      "autoRenew": false,
+      "paymentStatus": "rejected",
+      "paymentMethod": "bank_transfer",
+      "bankReference": "dgnhdghfdjf",
+      "paymentProof": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUSExMWFRUXFxcYFRYYFxkVFhcWFxcaFhgVFhgYHiggGBolHRcXITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGhAQGjUlICU1LS0vLS0wLy4tLSstLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/",
+      "amount": 199,
+      "currency": "EUR",
+      "rejectedAt": "2025-12-04T14:29:10.457Z",
+      "rejectedBy": "admin"
+    }
+  ],
+  "advertiserProfiles": [
+    {
+      "id": "prof_001",
+      "userId": "adv_001",
+      "companyName": "Coca Cola Albania",
+      "email": "ads@cocacola.al",
+      "phone": "+355692000000",
+      "website": "https://www.coca-cola.com/al/sq",
+      "address": "Rruga Dëshmorët e Kombit",
+      "city": "Tiranë",
+      "country": "Albania",
+      "taxId": "AL123456789",
+      "currentSubscriptionId": "sub_demo_1",
+      "totalAdsCreated": 4,
+      "activeAds": 3
+    },
+    {
+      "id": "e46e",
+      "userId": null,
+      "companyName": "Qumshti AL",
+      "email": "qumshtial@gmail.com",
+      "totalAdsCreated": 0,
+      "activeAds": 0
+    },
+    {
+      "id": "f566",
+      "userId": null,
+      "companyName": "quumshti112",
+      "email": "qumshtial1@gmail.com",
+      "totalAdsCreated": 0,
+      "activeAds": 0
+    },
+    {
+      "id": "0bfe",
+      "userId": "c3a4",
+      "companyName": "kosi",
+      "email": "kosi@gmail.com",
+      "totalAdsCreated": 0,
+      "activeAds": 0
+    },
+    {
+      "id": "159d",
+      "userId": "a18f",
+      "companyName": "reklami",
+      "email": "reklama@gmial.com",
+      "totalAdsCreated": 0,
+      "activeAds": 0
+    }
+  ],
+  "ads": [
+    {
+      "id": "7d3f",
+      "title": "Shijo Magjine e Festave !",
+      "company": "Coca Cola Al",
+      "imageUrl": "https://i.pinimg.com/originals/01/03/63/0103631793d8792ece35481b46802605.jpg",
+      "linkUrl": "https://www.coca-cola.com/al/sq",
+      "userId": "adv_001",
+      "subscriptionId": "sub_demo_1",
+      "status": "active",
+      "createdAt": "2025-11-29",
+      "updatedAt": "2025-12-01T10:30:00Z",
+      "expiresAt": "2026-01-01",
+      "approvedBy": "6717",
+      "approvedAt": "2025-12-01T10:30:00Z"
+    },
+    {
+      "id": "205d",
+      "title": "Eja Lundro ne Rrjetin 5G !",
+      "company": "Vodafone AL",
+      "imageUrl": "https://assets.cmcmarkets.com/images/Vodaphone_GettyImages-1289026784_1200px.jpeg",
+      "linkUrl": "https://www.vodafone.al/",
+      "userId": "adv_001",
+      "subscriptionId": "sub_demo_1",
+      "status": "active",
+      "createdAt": "2025-11-29",
+      "expiresAt": "2026-01-01"
+    },
+    {
+      "id": "a33e",
+      "title": "Ulje cmimesh ne cdo Dyqan!",
+      "company": "T.E.G",
+      "imageUrl": "https://www.iknshpk.al/sites/default/files/styles/projektet/public/images/projects/hyrja-vjole.jpg?itok=i8AX6b8S",
+      "linkUrl": "https://www.teg.al/",
+      "userId": "adv_001",
+      "subscriptionId": "sub_demo_1",
+      "status": "active",
+      "createdAt": "2025-11-29",
+      "expiresAt": "2026-01-01"
+    },
+    {
+      "id": "8914",
+      "title": "Hap Llogarine Tende ne pak minuta !",
+      "company": "Raiffeisen Bank AL",
+      "imageUrl": "https://cdnimpuls.com/tiranapost.al/media3/-800-0-6351923c3ad6d.jpg",
+      "linkUrl": "https://www.raiffeisen.al/en/individuals.html",
+      "status": "active",
+      "userId": "adv_002",
+      "subscriptionId": "sub_demo_1",
+      "createdAt": "2025-11-30",
+      "expiresAt": "2026-01-30",
+      "approvedAt": "2025-12-01T20:51:45.915Z",
+      "approvedBy": "admin"
+    },
+    {
+      "id": "8924",
+      "title": "Zbuloni 4 Shijet e reja!",
+      "company": "Propper Pizza AL",
+      "imageUrl": "https://theproperpizzacompany.com/wp-content/uploads/2020/09/Screen-Shot-2020-10-15-at-9.45.37-PM-1195x800.png",
+      "linkUrl": "https://properpizza.al/",
+      "status": "active",
+      "userId": "adv_002",
+      "subscriptionId": "sub_demo_1",
+      "createdAt": "2025-11-30",
+      "expiresAt": "2026-01-30",
+      "approvedAt": "2025-12-01T20:51:45.915Z",
+      "approvedBy": "admin"
+    },
+    {
+      "id": "8915",
+      "title": "Koleksioni i RI!",
+      "company": "Adidas Albania",
+      "imageUrl": "https://media.licdn.com/dms/image/v2/D4D22AQGujnIkXNiEGw/feedshare-shrink_800/B4DZRAUfMrHYAk-/0/1736245904808?e=2147483647&v=beta&t=bctZucKKTm20bbWNXAEw7IAPDZ1RNRMSpdjrYChRh4k",
+      "linkUrl": "https://www.balkansport.al/",
+      "status": "active",
+      "userId": "adv_002",
+      "subscriptionId": "sub_demo_1",
+      "createdAt": "2025-11-30",
+      "expiresAt": "2026-01-30",
+      "approvedAt": "2025-12-01T20:51:45.915Z",
+      "approvedBy": "admin"
+    },
+    {
+      "id": "a647",
+      "title": "Ulje 20% ne AZA Elektroniks ",
+      "company": "A.Z.A",
+      "imageUrl": "https://pajtoni.al/wp-content/uploads/2025/02/Pajtoni-61-1.jpg",
+      "linkUrl": "https://pajtoni.al/wp-content/uploads/2025/02/Pajtoni-61-1.jpg",
+      "subscriptionId": "e731",
+      "expiresAt": "2026-01-01",
+      "userId": "c3a4",
+      "status": "active",
+      "createdAt": "2025-12-04",
+      "approvedAt": "2025-12-04T13:56:55.575Z",
+      "approvedBy": "admin"
+    }
+  ],
+  "adAnalytics": [
+    {
+      "id": "analytics_7d3f",
+      "adId": "7d3f",
+      "impressions": 2170,
+      "clicks": 49,
+      "ctr": 2.26,
+      "dailyStats": [
+        {
+          "date": "2025-11-29",
+          "impressions": 512,
+          "clicks": 15
+        },
+        {
+          "date": "2025-11-30",
+          "impressions": 634,
+          "clicks": 19
+        },
+        {
+          "date": "2025-12-01",
+          "impressions": 377,
+          "clicks": 13
+        }
+      ],
+      "lastUpdated": "2025-12-31T14:11:44.840Z"
+    },
+    {
+      "id": "analytics_205d",
+      "adId": "205d",
+      "impressions": 1569,
+      "clicks": 32,
+      "ctr": 2.04,
+      "lastUpdated": "2025-12-31T14:11:54.825Z"
+    },
+    {
+      "id": "analytics_a33e",
+      "adId": "a33e",
+      "impressions": 1734,
+      "clicks": 30,
+      "ctr": 1.73,
+      "lastUpdated": "2025-12-31T14:12:04.932Z"
+    },
+    {
+      "id": "analytics_8914",
+      "adId": "8914",
+      "impressions": 608,
+      "clicks": 1,
+      "ctr": 0.16,
+      "lastUpdated": "2026-01-08T16:25:12.053Z"
+    },
+    {
+      "id": "df29",
+      "adId": "8915",
+      "impressions": 571,
+      "clicks": 3,
+      "ctr": 0.53,
+      "lastUpdated": "2026-01-08T16:25:32.919Z"
+    },
+    {
+      "id": "024e",
+      "adId": "a647",
+      "impressions": 461,
+      "clicks": 0,
+      "ctr": 0,
+      "lastUpdated": "2025-12-31T14:12:44.811Z"
+    },
+    {
+      "id": "eadc",
+      "adId": "8924",
+      "impressions": 492,
+      "clicks": 0,
+      "ctr": 0,
+      "lastUpdated": "2026-01-08T16:25:22.046Z"
+    }
+  ],
+  "paymentHistory": [
+    {
+      "id": "payment_001",
+      "userId": "adv_001",
+      "subscriptionId": "sub_demo_1",
+      "amount": 99,
+      "currency": "EUR",
+      "method": "bank_transfer",
+      "status": "completed",
+      "bankReference": "REF20251201001",
+      "paymentProof": "https://via.placeholder.com/600x400/4CAF50/FFFFFF?text=Payment+Proof",
+      "createdAt": "2025-12-01T09:00:00Z",
+      "completedAt": "2025-12-01T10:30:00Z",
+      "invoiceUrl": null
+    },
+    {
+      "id": "aa04",
+      "userId": null,
+      "subscriptionId": "e731",
+      "amount": 99,
+      "currency": "EUR",
+      "method": "bank_transfer",
+      "status": "completed",
+      "bankReference": "erefsvdfasgeg",
+      "paymentProof": "https://images.search.yahoo.com/search/images;_ylt=AwriiZ7UkC1ps7MOmhNXNyoA;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=milk&fr2=piv-web&type=E210US91215G0&fr=mcafee&imgurl=https%3A%2F%2Fhealth.maryland.gov%2Flaboratories%2FPublishingImages%2Fmilk.jpg",
+      "createdAt": "2025-12-01T20:10:36.946Z",
+      "completedAt": "2025-12-02T14:59:41.846Z"
+    },
+    {
+      "id": "cc05",
+      "userId": "a18f",
+      "subscriptionId": "4232",
+      "amount": 99,
+      "currency": "EUR",
+      "method": "bank_transfer",
+      "status": "pending",
+      "bankReference": "",
+      "createdAt": "2025-12-04T14:14:50.578Z"
+    },
+    {
+      "id": "42f6",
+      "userId": "a18f",
+      "subscriptionId": "5eb0",
+      "amount": 199,
+      "currency": "EUR",
+      "method": "bank_transfer",
+      "status": "pending",
+      "bankReference": "dgnhdghfdjf",
+      "paymentProof": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/+XeUrvBHWIE6vzMGSuIx68D7BDJthmnJwvMZnVixiFdEzQaiYAd4vD2RCWCNrl1B5xHlWlrYnDTOMMGoa4bBG/fRc/oBDtI7eMKFEIIOYcCd8KFECWZZMWpdYUKAiMsLDqQoUEU4YjaFCiBGEwwmFCgBOE8ghpPJHIUQhDMOGUUJx5I5CgBIG5vXERbk9cKFBIQu8RM0KFEIWLG2Mct7AxyFAIC5lN0Vpl2FCggK0yzKTkIhtVgStbohQojIVjYk8kQoUKIQ//Z",
+      "createdAt": "2025-12-04T14:21:58.701Z"
+    }
+  ],
+  "contact": [
+    {
+      "id": "58f2",
+      "name": "aldo",
+      "email": "aldo@mail.com",
+      "subject": "Jam i interesuar per te reklamuar te ju !",
+      "message": "dua te bej nje aplikim per te punuar te jua pasi shoh qe webi juaj ka disa probleme qe un mund tju ndihmoj ti rregulloni , Faleminderit !",
+      "createdAt": "2025-12-08T13:20:13.458Z",
+      "read": true
+    }
+  ],
+  "cvs": [
+    {
+      "id": "1766157021009",
+      "userId": "1ea1",
+      "name": "CV_Eraldo_Mecani.Front-end.pdf",
+      "template": "modern",
+      "personalInfo": {
+        "fullName": "Plotëso më vonë",
+        "email": "",
+        "phone": "",
+        "location": "",
+        "title": "",
+        "summary": ""
+      },
+      "experience": [],
+      "education": [],
+      "skills": [],
+      "certifications": [],
+      "projects": [],
+      "languages": [],
+      "createdAt": "2025-12-19T15:10:21.009Z",
+      "updatedAt": "2025-12-19T15:10:21.009Z",
+      "isDefault": false
+    },
+    {
+      "id": "1766157048734",
+      "userId": "1ea1",
+      "name": "Eraldo Mecani.  Social Media Menagment Tiranë.pdf",
+      "template": "modern",
+      "personalInfo": {
+        "fullName": "Plotëso më vonë",
+        "email": "",
+        "phone": "",
+        "location": "",
+        "title": "",
+        "summary": ""
+      },
+      "experience": [],
+      "education": [],
+      "skills": [],
+      "certifications": [],
+      "projects": [],
+      "languages": [],
+      "createdAt": "2025-12-19T15:10:48.734Z",
+      "updatedAt": "2025-12-19T15:10:48.734Z",
+      "isDefault": false
+    },
+    {
+      "id": "1766157213916",
+      "userId": "1ea1",
+      "name": "CV_Eraldo_Mecani.Front-end.pdf",
+      "template": "modern",
+      "personalInfo": {
+        "fullName": "Plotëso më vonë",
+        "email": "",
+        "phone": "",
+        "location": "",
+        "title": "",
+        "summary": ""
+      },
+      "experience": [],
+      "education": [],
+      "skills": [],
+      "certifications": [],
+      "projects": [],
+      "languages": [],
+      "createdAt": "2025-12-19T15:13:33.916Z",
+      "updatedAt": "2025-12-19T15:13:33.916Z",
+      "isDefault": false
+    },
+    {
+      "id": "1766332106813",
+      "name": "CV i Ri",
+      "template": "professional",
+      "personalInfo": {
+        "fullName": "",
+        "email": "",
+        "phone": "",
+        "location": "",
+        "title": "",
+        "summary": ""
+      },
+      "experience": [
+        {
+          "id": "1766332084202",
+          "company": "",
+          "position": "",
+          "location": "",
+          "startDate": "",
+          "endDate": "",
+          "current": false,
+          "description": ""
+        }
+      ],
+      "education": [
+        {
+          "id": "1766332087576",
+          "institution": "",
+          "degree": "",
+          "field": "",
+          "location": "",
+          "startDate": "",
+          "endDate": "",
+          "current": false,
+          "gpa": ""
+        }
+      ],
+      "skills": [
+        {
+          "id": "1766332091101",
+          "name": "",
+          "level": 3,
+          "category": "technical"
+        }
+      ],
+      "certifications": [],
+      "projects": [],
+      "languages": [],
+      "isDefault": false,
+      "userId": "1ea1",
+      "createdAt": "2025-12-21T15:48:26.813Z",
+      "updatedAt": "2025-12-21T15:48:26.813Z"
+    }
+  ],
+  "vipPackages": [
+    {
+      "id": "basic",
+      "name": "Basic VIP",
+      "price": 6,
+      "duration": 7,
+      "color": "cyan",
+      "gradientFrom": "from-cyan-400",
+      "gradientTo": "to-cyan-600",
+      "textColor": "text-cyan-400",
+      "bgColor": "bg-cyan-500/20",
+      "borderColor": "border-cyan-400/50",
+      "icon": "Zap",
+      "popular": false
+    },
+    {
+      "id": "premium",
+      "name": "Premium VIP",
+      "price": 14,
+      "duration": 20,
+      "color": "purple",
+      "gradientFrom": "from-purple-400",
+      "gradientTo": "to-purple-600",
+      "textColor": "text-purple-400",
+      "bgColor": "bg-purple-500/20",
+      "borderColor": "border-purple-400/50",
+      "icon": "Crown",
+      "popular": true
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise VIP",
+      "price": 26,
+      "duration": 40,
+      "color": "pink",
+      "gradientFrom": "from-pink-400",
+      "gradientTo": "to-pink-600",
+      "textColor": "text-pink-400",
+      "bgColor": "bg-pink-500/20",
+      "borderColor": "border-pink-400/50",
+      "icon": "Rocket",
+      "popular": false
+    }
+  ]
+}
